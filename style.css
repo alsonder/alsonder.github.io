@@ -401,12 +401,6 @@ footer p {
 .course-table th:nth-child(2) { width: 30%; }
 .course-table th:nth-child(3) { width: 32%; }
 
-/* Kursustabeller med ugenummer (kurser.html) */
-.course-table.with-week th:nth-child(1) { width: 34%; }
-.course-table.with-week th:nth-child(2) { width: 8%; }
-.course-table.with-week th:nth-child(3) { width: 30%; }
-.course-table.with-week th:nth-child(4) { width: 28%; }
-
 .course-table th,
 .course-table td {
     padding: 8px;
