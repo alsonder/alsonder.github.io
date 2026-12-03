@@ -400,6 +400,10 @@ footer p {
 .course-table th:nth-child(1) { width: 38%; }
 .course-table th:nth-child(2) { width: 30%; }
 .course-table th:nth-child(3) { width: 32%; }
+.course-table.with-week th:nth-child(1) { width: 30%; }
+.course-table.with-week th:nth-child(2) { width: 10%; }
+.course-table.with-week th:nth-child(3) { width: 32%; }
+.course-table.with-week th:nth-child(4) { width: 28%; }
 
 .course-table th,
 .course-table td {
