@@ -400,10 +400,12 @@ footer p {
 .course-table th:nth-child(1) { width: 38%; }
 .course-table th:nth-child(2) { width: 30%; }
 .course-table th:nth-child(3) { width: 32%; }
-.course-table.with-week th:nth-child(1) { width: 30%; }
-.course-table.with-week th:nth-child(2) { width: 10%; }
-.course-table.with-week th:nth-child(3) { width: 32%; }
-.course-table.with-week th:nth-child(4) { width: 28%; }
+.course-table.with-week th:nth-child(1) { width: 28%; }
+.course-table.with-week th:nth-child(2) { width: 7%; }
+.course-table.with-week th:nth-child(3) { width: 29%; }
+.course-table.with-week th:nth-child(4) { width: 36%; }
+.course-table.with-week th:nth-child(2),
+.course-table.with-week td:nth-child(2) { text-align: center; }
 
 .course-table th,
 .course-table td {
@@ -744,6 +746,9 @@ footer p {
         padding-top: 8px;
         padding-bottom: 8px;
     }
+
+    .course-table.with-week td:nth-child(2) { text-align: left; }
+    .course-table td.no-week { display: none; }
 
     .course-table td:before {
         content: attr(data-label) ": ";
